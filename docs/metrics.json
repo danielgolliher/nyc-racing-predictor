@@ -1,0 +1,11 @@
+{
+  "n_train": 979410,
+  "n_test": 83196,
+  "holdout_start": "2026-01-21",
+  "roc_auc": 0.6830773462219992,
+  "avg_precision": 0.4420979112178805,
+  "brier": 0.18145024649606012,
+  "precision_at_top20_per_night": 0.6664835164835164,
+  "positive_rate_train": 0.33269723609111607,
+  "positive_rate_test": 0.27248906197413336
+}
